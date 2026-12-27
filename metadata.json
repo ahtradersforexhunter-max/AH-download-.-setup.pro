@@ -1,0 +1,6 @@
+{
+  "name": "AH TRADING – Institutional Trading Desk",
+  "description": "Official public portal for AH TRADING – Institutional Trading Desk. Explore live market previews, AI-powered analysis tools, all 20 trading platform features, direct Desktop and Mobile application access, and Help & Support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
